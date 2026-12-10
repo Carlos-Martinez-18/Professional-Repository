@@ -7,10 +7,9 @@
 ## 🧠 Sobre mí
 
 - 🎓 Estudiante de Ingeniería en Sistemas
-- ⚾ Beisbolista con aspiraciones profesionales (contrato con los Yankees en proceso)
 - 💻 Conocimientos en:
   - Microsoft Office (Word, Excel, PowerPoint)
-  - HTML, CSS y JavaScript
+  - HTML, CSS, JavaScript, py.
   - Transcripción y mecanografía
   - Redacción con excelente ortografía y léxico
 
